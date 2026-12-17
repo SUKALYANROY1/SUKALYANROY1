@@ -108,11 +108,11 @@ A full-stack digital voting application built on the MERN stack, with JWT-based 
 
 ### 📱 E-Voting Android Application
 
-An electronic voting application developed using Java and Android Studio.
+An Android e-voting application with Firebase phone OTP verification and real-time vote recording.
 
-**Tech Stack:** Java | Android Studio
+**Tech Stack:** Java | Android Studio | Firebase Auth | Firebase Realtime Database
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUKALYANROY1/evoting-app)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUKALYANROY1/android-evoting-app)
 
 ---
 
