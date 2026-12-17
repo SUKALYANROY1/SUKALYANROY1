@@ -98,11 +98,11 @@ A professional portfolio showcasing my experience, technical skills, projects an
 
 ### 🗳️ Digital Voting System
 
-A web-based digital voting project developed using the MERN stack.
+A full-stack digital voting application built on the MERN stack, with JWT-based authentication and Redux Toolkit state management.
 
 **Tech Stack:** MongoDB | Express.js | React.js | Node.js
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUKALYANROY1/digital_voting)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUKALYANROY1/digital-voting-system)
 
 ---
 
